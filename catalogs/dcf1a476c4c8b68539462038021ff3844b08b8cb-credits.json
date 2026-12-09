@@ -1,0 +1,2402 @@
+[
+  {
+    "number": "ST0001",
+    "id": "water-proc-hz-quyuan-lotus",
+    "name": "曲院荷区 · 雨珠荷浦",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0002",
+    "id": "water-proc-hz-sudi-willow",
+    "name": "苏堤柳岸 · 扫水根湾",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/water",
+    "origin": "generated"
+  },
+  {
+    "number": "ST0003",
+    "id": "water-proc-hz-qiuxue-reeds",
+    "name": "秋雪庵芦滩 · 芦根静汊",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0004",
+    "id": "water-proc-hz-xixi-pond-cut",
+    "name": "西溪塘基 · 双塘过水口",
+    "author": "代码生成世界 contributors；扫描 Dimitrios Savva, Kless Gyzen, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（使用的扫描网格或材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "damp_beach_sand_02",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0005",
+    "id": "water-proc-hz-qiaoxi-water-steps",
+    "name": "桥西河埠 · 磨石水阶",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0006",
+    "id": "water-proc-hz-xiaohe-wharf",
+    "name": "小河泊位 · 护舷尾涡",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0007",
+    "id": "water-proc-hz-jiuxi-confluence",
+    "name": "九溪山涧 · 双支汇流",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0008",
+    "id": "water-proc-hz-longjing-tea-runoff",
+    "name": "龙井茶坡 · 雨后行间水",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/water",
+    "origin": "generated"
+  },
+  {
+    "number": "ST0009",
+    "id": "water-proc-hz-longjing-spring-eye",
+    "name": "龙井泉池 · 石隙浮泉",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0010",
+    "id": "water-proc-hz-qiantang-bore",
+    "name": "钱塘潮头 · 浅滩卷浪",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/water",
+    "origin": "generated"
+  },
+  {
+    "number": "ST0011",
+    "id": "water-hq-rhine-falls",
+    "name": "莱茵瀑布 · 跌水岩台",
+    "author": "Swiss Federal Office of Topography swisstopo（测绘、影像）／代码生成世界（衍生网格、波形与材质）／Dario Barresi、Rico Cilliers（岩面微材质）",
+    "license": "swisstopo Open Government Data — free use for all purposes with attribution; Rock Face 03: CC0-1.0",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2026_2688-1281",
+    "origin": "derived"
+  },
+  {
+    "number": "ST0012",
+    "id": "water-hq-shore-pebble-spring",
+    "name": "砾床泉眼",
+    "author": "Amal Kumar (ganges_river_pebbles)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_boulders_01",
+    "sources": [
+      {
+        "asset": "ganges_river_pebbles",
+        "url": "https://polyhaven.com/a/ganges_river_pebbles",
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "namaqualand_boulders_01",
+        "url": "https://polyhaven.com/a/namaqualand_boulders_01",
+        "authors": {
+          "Greg Zaal": "Photography",
+          "Jenelle van Heerden": "modeling"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0013",
+    "id": "water-hq-shore-moss-riffle",
+    "name": "苔石浅濑",
+    "author": "Rob Tuytel (river_small_rocks)；Rico Cilliers (river_small_rocks)；Kless Gyzen (rock_moss_set_01)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_moss_set_01",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "url": "https://polyhaven.com/a/river_small_rocks",
+        "authors": {
+          "Rob Tuytel": "Photography, Processing",
+          "Rico Cilliers": "Minor adjustment"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "url": "https://polyhaven.com/a/rock_moss_set_01",
+        "authors": {
+          "Kless Gyzen": "All"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0014",
+    "id": "water-hq-shore-stair-cascade",
+    "name": "阶岩叠水",
+    "author": "Amal Kumar (dry_riverbed_rock)；Jenelle van Heerden (rock_09)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_09",
+    "sources": [
+      {
+        "asset": "dry_riverbed_rock",
+        "url": "https://polyhaven.com/a/dry_riverbed_rock",
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "rock_09",
+        "url": "https://polyhaven.com/a/rock_09",
+        "authors": {
+          "Jenelle van Heerden": "All"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0015",
+    "id": "water-hq-shore-braided-bar",
+    "name": "双汊砾洲",
+    "author": "Amal Kumar (ganges_river_pebbles)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_boulders_01",
+    "sources": [
+      {
+        "asset": "ganges_river_pebbles",
+        "url": "https://polyhaven.com/a/ganges_river_pebbles",
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "namaqualand_boulders_01",
+        "url": "https://polyhaven.com/a/namaqualand_boulders_01",
+        "authors": {
+          "Greg Zaal": "Photography",
+          "Jenelle van Heerden": "modeling"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0016",
+    "id": "water-hq-shore-rock-tidepool",
+    "name": "礁环潮池",
+    "author": "Rob Tuytel (coast_land_rocks_01)；Rico Cilliers (coast_land_rocks_01)；Rob Tuytel (coast_land_rocks_02)；Rico Cilliers (coast_land_rocks_02)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/coast_land_rocks_02",
+    "sources": [
+      {
+        "asset": "coast_land_rocks_01",
+        "url": "https://polyhaven.com/a/coast_land_rocks_01",
+        "authors": {
+          "Rob Tuytel": "Photography, Processing",
+          "Rico Cilliers": "Tiling, Adjustments"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "coast_land_rocks_02",
+        "url": "https://polyhaven.com/a/coast_land_rocks_02",
+        "authors": {
+          "Rob Tuytel": "Photography, processing",
+          "Rico Cilliers": "cleanup"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0017",
+    "id": "water-hq-shore-tidal-runnels",
+    "name": "潮间沙沟",
+    "author": "Dimitrios Savva (damp_beach_sand_02)；Kuutti Siitonen (lambis_shell)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/lambis_shell",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "url": "https://polyhaven.com/a/damp_beach_sand_02",
+        "authors": {
+          "Dimitrios Savva": "All"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "lambis_shell",
+        "url": "https://polyhaven.com/a/lambis_shell",
+        "authors": {
+          "Kuutti Siitonen": "All"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0018",
+    "id": "water-hq-shore-shingle-swash",
+    "name": "浪洗卵石滩",
+    "author": "Rob Tuytel (coast_sand_rocks_02)；Rob Tuytel (sand_rocks_small_01)；Rico Cilliers (sand_rocks_small_01)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/sand_rocks_small_01",
+    "sources": [
+      {
+        "asset": "coast_sand_rocks_02",
+        "url": "https://polyhaven.com/a/coast_sand_rocks_02",
+        "authors": {
+          "Rob Tuytel": "All"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "sand_rocks_small_01",
+        "url": "https://polyhaven.com/a/sand_rocks_small_01",
+        "authors": {
+          "Rob Tuytel": "Photography, processing",
+          "Rico Cilliers": "cleanup"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0019",
+    "id": "water-hq-shore-bedrock-kettle",
+    "name": "基岩壶穴",
+    "author": "Dario Barresi (rock_face_03)；Rico Cilliers (rock_face_03)；Jenelle van Heerden (namaqualand_boulder_03)；Dario Barresi (namaqualand_boulder_03)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_boulder_03",
+    "sources": [
+      {
+        "asset": "rock_face_03",
+        "url": "https://polyhaven.com/a/rock_face_03",
+        "authors": {
+          "Dario Barresi": "Photography",
+          "Rico Cilliers": "Processing"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "namaqualand_boulder_03",
+        "url": "https://polyhaven.com/a/namaqualand_boulder_03",
+        "authors": {
+          "Jenelle van Heerden": "modeling",
+          "Dario Barresi": "Photography"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0020",
+    "id": "water-hq-shore-snag-backwater",
+    "name": "倒木回水湾",
+    "author": "Rob Tuytel (brown_mud_rocks_01)；Jenelle van Heerden (dead_tree_trunk_02)；Rico Cilliers (dead_tree_trunk_02)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/dead_tree_trunk_02",
+    "sources": [
+      {
+        "asset": "brown_mud_rocks_01",
+        "url": "https://polyhaven.com/a/brown_mud_rocks_01",
+        "authors": {
+          "Rob Tuytel": "All"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "dead_tree_trunk_02",
+        "url": "https://polyhaven.com/a/dead_tree_trunk_02",
+        "authors": {
+          "Jenelle van Heerden": "Photography",
+          "Rico Cilliers": "processing"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0021",
+    "id": "water-hq-shore-plunge-ledge",
+    "name": "悬唇跌水潭",
+    "author": "Dario Barresi (rock_boulder_cracked)；Dimitrios Savva (rock_boulder_cracked)；Jenelle van Heerden (rock_07)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_07",
+    "sources": [
+      {
+        "asset": "rock_boulder_cracked",
+        "url": "https://polyhaven.com/a/rock_boulder_cracked",
+        "authors": {
+          "Dario Barresi": "Processing",
+          "Dimitrios Savva": "Photography"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "rock_07",
+        "url": "https://polyhaven.com/a/rock_07",
+        "authors": {
+          "Jenelle van Heerden": "All"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0022",
+    "id": "water-hq-shore-moss-seep",
+    "name": "苔石裂隙渗泉",
+    "author": "eye-candy.xyz (forest_floor)；Kless Gyzen (rock_moss_set_02)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_moss_set_02",
+    "sources": [
+      {
+        "asset": "forest_floor",
+        "url": "https://polyhaven.com/a/forest_floor",
+        "authors": {
+          "eye-candy.xyz": "All"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "url": "https://polyhaven.com/a/rock_moss_set_02",
+        "authors": {
+          "Kless Gyzen": "All"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0023",
+    "id": "water-hq-shore-rain-ruts",
+    "name": "雨后车辙水洼",
+    "author": "Rob Tuytel (brown_mud)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；eye-candy.xyz (forest_floor)；代码生成世界（水体预制件与组合）",
+    "license": "CC0-1.0 (Poly Haven scan inputs); MIT (original assembly and tooling)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_boulders_01",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "url": "https://polyhaven.com/a/brown_mud",
+        "authors": {
+          "Rob Tuytel": "All"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "namaqualand_boulders_01",
+        "url": "https://polyhaven.com/a/namaqualand_boulders_01",
+        "authors": {
+          "Greg Zaal": "Photography",
+          "Jenelle van Heerden": "modeling"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "asset": "forest_floor",
+        "url": "https://polyhaven.com/a/forest_floor",
+        "authors": {
+          "eye-candy.xyz": "All"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0024",
+    "id": "water-hq-jonction",
+    "name": "日内瓦 · 罗讷河与阿尔沃河交汇",
+    "author": "Swiss Federal Office of Topography swisstopo（测绘、影像）／代码生成世界（衍生网格、波形与材质）",
+    "license": "swisstopo Open Government Data — free use for all purposes with attribution",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2021_2498-1117",
+    "origin": "derived"
+  },
+  {
+    "number": "ST0025",
+    "id": "water-hq-caumasee",
+    "name": "考马湖 · 湖心岛浅滩",
+    "author": "Swiss Federal Office of Topography swisstopo（测绘、影像）／代码生成世界（衍生网格、波形与材质）",
+    "license": "swisstopo Open Government Data — free use for all purposes with attribution",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2023_2741-1187",
+    "origin": "derived"
+  },
+  {
+    "number": "ST0026",
+    "id": "water-hq-oeschinensee",
+    "name": "厄希嫩湖 · 石滩湾",
+    "author": "Swiss Federal Office of Topography swisstopo（测绘、影像）／代码生成世界（衍生网格、波形与材质）",
+    "license": "swisstopo Open Government Data — free use for all purposes with attribution",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2025_2621-1149",
+    "origin": "derived"
+  },
+  {
+    "number": "ST0027",
+    "id": "water-hq-seealpsee",
+    "name": "塞阿尔卑湖 · 草甸浅湾",
+    "author": "Swiss Federal Office of Topography swisstopo（测绘、影像）／代码生成世界（衍生网格、波形与材质）",
+    "license": "swisstopo Open Government Data — free use for all purposes with attribution",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2026_2748-1237",
+    "origin": "derived"
+  },
+  {
+    "number": "ST0028",
+    "id": "water-hq-derborence",
+    "name": "德博朗斯湖 · 冲积浅岸",
+    "author": "Swiss Federal Office of Topography swisstopo（测绘、影像）／代码生成世界（衍生网格、波形与材质）",
+    "license": "swisstopo Open Government Data — free use for all purposes with attribution",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2024_2582-1125",
+    "origin": "derived"
+  },
+  {
+    "number": "ST0029",
+    "id": "water-hq-kander-delta",
+    "name": "图恩湖 · 坎德尔河三角洲",
+    "author": "Swiss Federal Office of Topography swisstopo（测绘、影像）／代码生成世界（衍生网格、波形与材质）",
+    "license": "swisstopo Open Government Data — free use for all purposes with attribution",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2025_2615-1173",
+    "origin": "derived"
+  },
+  {
+    "number": "ST0030",
+    "id": "water-hq-reichenau",
+    "name": "赖兴瑙 · 前后莱茵河汇口",
+    "author": "Swiss Federal Office of Topography swisstopo（测绘、影像）／代码生成世界（衍生网格、波形与材质）",
+    "license": "swisstopo Open Government Data — free use for all purposes with attribution",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2023_2750-1187",
+    "origin": "derived"
+  },
+  {
+    "number": "ST0031",
+    "id": "water-proc-masonry-well",
+    "name": "砖砌水井",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/94706b83cc4539968acbc8aecb8d8402c670e7d1/source-water-f4520ccfb64d2446ad07.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "ST0032",
+    "id": "water-proc-trestle-launder",
+    "name": "木架引水槽",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/94706b83cc4539968acbc8aecb8d8402c670e7d1/source-water-f4520ccfb64d2446ad07.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "ST0033",
+    "id": "water-proc-bamboo-ablution",
+    "name": "竹引手水钵",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/94706b83cc4539968acbc8aecb8d8402c670e7d1/source-water-f4520ccfb64d2446ad07.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "ST0034",
+    "id": "water-v4-hz-draincomb",
+    "name": "河渠前池 · 斜栅积叶",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0035",
+    "id": "water-v4-hz-pontoon",
+    "name": "运河湾 · 浮筒系泊",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0036",
+    "id": "water-v4-hz-wheel",
+    "name": "茶坞水渠 · 下击木水轮",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0037",
+    "id": "water-v4-hz-gabion",
+    "name": "河湾岸趾 · 阶梯石笼",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0038",
+    "id": "water-v4-hz-pothole-arch",
+    "name": "山溪 · 穿孔石梁",
+    "author": "代码生成世界 contributors；扫描 Amal Kumar, Dario Barresi, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/ganges_river_pebbles",
+    "sources": [
+      {
+        "asset": "ganges_river_pebbles",
+        "originalUrl": "https://polyhaven.com/a/ganges_river_pebbles",
+        "author": "Amal Kumar",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_face_03",
+        "originalUrl": "https://polyhaven.com/a/rock_face_03",
+        "author": "Dario Barresi, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0039",
+    "id": "water-v4-hz-pier",
+    "name": "运河 · 尖鼻桥墩绕流",
+    "author": "代码生成世界 contributors；扫描 Amal Kumar, Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/ganges_river_pebbles",
+    "sources": [
+      {
+        "asset": "ganges_river_pebbles",
+        "originalUrl": "https://polyhaven.com/a/ganges_river_pebbles",
+        "author": "Amal Kumar",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0040",
+    "id": "water-v4-hz-gabion-mattress",
+    "name": "塘岸 · 活桩编柳护脚",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0041",
+    "id": "water-v4-hz-booms",
+    "name": "运河 · 弧形拦漂浮排",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0042",
+    "id": "water-v4-hz-notch",
+    "name": "茶山支渠 · 三角量水堰",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0043",
+    "id": "water-v4-hz-flap",
+    "name": "运河排口 · 铰盖吐水",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0044",
+    "id": "water-v4-hz-siphon",
+    "name": "西溪塘堤 · 虹吸过堤",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0045",
+    "id": "water-v4-hz-screw",
+    "name": "圩田水渠 · 螺旋提水槽",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0046",
+    "id": "water-v4-hz-burreed",
+    "name": "西溪 · 球果黑三棱水丛",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0047",
+    "id": "water-v4-hz-duckweed",
+    "name": "西溪 · 浮萍根帘",
+    "author": "代码生成世界 contributors；扫描 Amal Kumar, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "ganges_river_pebbles",
+        "originalUrl": "https://polyhaven.com/a/ganges_river_pebbles",
+        "author": "Amal Kumar",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0048",
+    "id": "water-v4-hz-cattail",
+    "name": "湿塘 · 蒲棒浅水带",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0049",
+    "id": "water-v4-hz-mussels",
+    "name": "浅水 · 双瓣河蚌沙床",
+    "author": "代码生成世界 contributors；扫描 Dimitrios Savva",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0050",
+    "id": "water-v4-hz-nests",
+    "name": "芦汊 · 水上浮巢",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0051",
+    "id": "water-v4-hz-gravelredd",
+    "name": "溪床 · 翻砾浅窝",
+    "author": "代码生成世界 contributors；扫描 Amal Kumar, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/ganges_river_pebbles",
+    "sources": [
+      {
+        "asset": "ganges_river_pebbles",
+        "originalUrl": "https://polyhaven.com/a/ganges_river_pebbles",
+        "author": "Amal Kumar",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0052",
+    "id": "water-v4-hz-chain",
+    "name": "庭池 · 铜杯雨链",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0053",
+    "id": "water-v4-hz-well",
+    "name": "茶村 · 砖井辘轳",
+    "author": "代码生成世界 contributors；扫描 Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0054",
+    "id": "water-v4-hz-vane",
+    "name": "河埠 · 静水井浮标",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0055",
+    "id": "water-v4-hz-rain-garden",
+    "name": "滨水步道 · 路缘雨水花园",
+    "author": "代码生成世界 contributors；扫描 Amal Kumar, Dario Barresi, Dimitrios Savva, Kless Gyzen, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "ganges_river_pebbles",
+        "originalUrl": "https://polyhaven.com/a/ganges_river_pebbles",
+        "author": "Amal Kumar",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0056",
+    "id": "water-v4-hz-skimmer",
+    "name": "湖岸 · 浮式撇水篮",
+    "author": "代码生成世界 contributors；扫描 Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0057",
+    "id": "water-v4-hz-shishi",
+    "name": "茶园水庭 · 竹筒枢轴受水",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_face_03",
+        "originalUrl": "https://polyhaven.com/a/rock_face_03",
+        "author": "Dario Barresi, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0058",
+    "id": "water-v4-hz-fishladder",
+    "name": "河渠 · 交错竖缝鱼道",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（扫描材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0059",
+    "id": "water-v4-hz-revetment",
+    "name": "钱塘江 · 抛石护脚",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（使用的扫描网格或材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_face_03",
+        "originalUrl": "https://polyhaven.com/a/rock_face_03",
+        "author": "Dario Barresi, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0060",
+    "id": "water-v4-hz-weirbreach",
+    "name": "溪口 · 冲豁卵石堰",
+    "author": "代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（源码和原创几何）；CC0-1.0（使用的扫描网格或材质）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_face_03",
+        "originalUrl": "https://polyhaven.com/a/rock_face_03",
+        "author": "Dario Barresi, Rico Cilliers",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0061",
+    "id": "water-v4-hz-mooring-dolphin",
+    "name": "三斜桩系船墩分流",
+    "author": "Code Generated World contributors；Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0062",
+    "id": "water-v4-hz-cone-fender",
+    "name": "锥筒护舷板缘回洗",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0063",
+    "id": "water-v4-hz-fish-hoist",
+    "name": "鱼斗提升井透笼水面",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0064",
+    "id": "water-v4-hz-lift-net",
+    "name": "塘口四角罾网浸水",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0065",
+    "id": "water-v4-hz-fyke-mouth",
+    "name": "浅水倒须鱼笼入流",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0066",
+    "id": "water-v4-hz-nursery-netpen",
+    "name": "塘边育苗软网箱",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0067",
+    "id": "water-v4-hz-living-wattle",
+    "name": "塘基活柳编篱水线",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0068",
+    "id": "water-v4-hz-slip-cradle",
+    "name": "入水船架轨端退浪",
+    "author": "Code Generated World contributors；Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0069",
+    "id": "water-scan-2672ab3b88ab",
+    "name": "英吉利海峡莱姆湾海绵礁脊",
+    "author": "Matt Doggett",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/long-ledges-lyme-bay-2672ab3b88ab41099f0405c1a05dafbe",
+    "sources": [
+      {
+        "label": "原始现场扫描与许可",
+        "url": "https://sketchfab.com/3d-models/long-ledges-lyme-bay-2672ab3b88ab41099f0405c1a05dafbe"
+      },
+      {
+        "label": "尺度参照",
+        "url": "https://sketchfab.com/3d-models/none-2672ab3b88ab41099f0405c1a05dafbe"
+      },
+      {
+        "label": "不可变档案",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-003/2672ab3b88ab41099f0405c1a05dafbe.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "ST0070",
+    "id": "water-scan-71994bced633",
+    "name": "爱尔兰库利半岛的抬升海滩剖面",
+    "author": "MCG 3D",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/glacial-sediments-templetown-beach-cooley-71994bced6334251ace518ff8b09ecb3",
+    "sources": [
+      {
+        "label": "原始现场扫描与许可",
+        "url": "https://sketchfab.com/3d-models/glacial-sediments-templetown-beach-cooley-71994bced6334251ace518ff8b09ecb3"
+      },
+      {
+        "label": "尺度参照",
+        "url": "https://sketchfab.com/3d-models/none-71994bced6334251ace518ff8b09ecb3"
+      },
+      {
+        "label": "不可变档案",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-065/71994bced6334251ace518ff8b09ecb3.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "ST0071",
+    "id": "water-scan-c21bcda1a2c0",
+    "name": "加州外海D1246海底热液喷口",
+    "author": "MBARI",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/d1246-miniature-deep-sea-hydrothermal-vent-c21bcda1a2c04452a72ea4bf5c525dab",
+    "sources": [
+      {
+        "label": "原始现场扫描与许可",
+        "url": "https://sketchfab.com/3d-models/d1246-miniature-deep-sea-hydrothermal-vent-c21bcda1a2c04452a72ea4bf5c525dab"
+      },
+      {
+        "label": "尺度参照",
+        "url": "https://sketchfab.com/3d-models/none-c21bcda1a2c04452a72ea4bf5c525dab"
+      },
+      {
+        "label": "不可变档案",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-043/c21bcda1a2c04452a72ea4bf5c525dab.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "ST0072",
+    "id": "water-v4-hz-gate-recess",
+    "name": "闸门收门龛回水",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0073",
+    "id": "water-v4-hz-paddle-aerator",
+    "name": "塘面叶轮打水区",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0074",
+    "id": "water-v4-hz-triangular-gauge",
+    "name": "三角薄壁堰收缩水舌",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0075",
+    "id": "water-v4-hz-spring-capture",
+    "name": "片石覆顶集泉口",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0076",
+    "id": "water-v4-hz-flared-outfall",
+    "name": "坡沟八字翼墙出水",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0077",
+    "id": "water-v4-hz-log-crib-drop",
+    "name": "纵横木栈透水跌坎",
+    "author": "Code Generated World contributors；Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0078",
+    "id": "water-scan-63d16b5c5cb8",
+    "name": "英国克罗默海崖的浪蚀凹壁",
+    "author": "South West Aerial Surveys",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/cromer-cliff-base-norfolk-63d16b5c5cb84449acf48e7c98dd485c",
+    "sources": [
+      {
+        "label": "原始现场扫描与许可",
+        "url": "https://sketchfab.com/3d-models/cromer-cliff-base-norfolk-63d16b5c5cb84449acf48e7c98dd485c"
+      },
+      {
+        "label": "尺度参照",
+        "url": "https://sketchfab.com/3d-models/none-63d16b5c5cb84449acf48e7c98dd485c"
+      },
+      {
+        "label": "不可变档案",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-001/63d16b5c5cb84449acf48e7c98dd485c.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "ST0079",
+    "id": "water-v4-hz-rock-flutes",
+    "name": "纵沟蚀槽石床",
+    "author": "Code Generated World contributors；Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0080",
+    "id": "water-v4-hz-lateral-overflow",
+    "name": "干渠侧堰分水支槽",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0081",
+    "id": "water-v4-hz-mudcrack-pavement",
+    "name": "复淹泥滩缩裂床",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0082",
+    "id": "water-v4-hz-braid-island",
+    "name": "辫状心滩分复流水域",
+    "author": "Code Generated World contributors；Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0083",
+    "id": "water-v4-hz-crab-pellets",
+    "name": "退潮蟹穴泥丸滩",
+    "author": "Code Generated World contributors；Dimitrios Savva, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0084",
+    "id": "water-v4-hz-clay-headcut",
+    "name": "黏土陡坎溯源冲刷",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0085",
+    "id": "water-v4-hz-infiltration-gallery",
+    "name": "岸脚集水陶管渗槽",
+    "author": "Code Generated World contributors；Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0086",
+    "id": "water-v4-hz-shelf-cascade",
+    "name": "山溪双弧岩台薄跌",
+    "author": "Code Generated World contributors；Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0087",
+    "id": "water-v4-hz-brush-mattress",
+    "name": "交错柴排沉滩缓流",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0088",
+    "id": "water-v4-hz-zigbridge",
+    "name": "湖园 · 折板步桥水隙",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_face_03",
+        "author": "Dario Barresi, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/rock_face_03",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0089",
+    "id": "water-v4-hz-santan-hollow-marker",
+    "name": "三潭印月石标基座湖面",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_face_03",
+        "author": "Dario Barresi, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/rock_face_03",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0090",
+    "id": "water-v4-hz-rock-bypass",
+    "name": "粗床绕石洄游旁渠",
+    "author": "Code Generated World contributors；Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0091",
+    "id": "water-v4-hz-pointbar-scroll",
+    "name": "弯道点坝弧脊间水",
+    "author": "Code Generated World contributors；Dimitrios Savva, Kless Gyzen",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0092",
+    "id": "water-v4-hz-jiande-hei-scallop-wall",
+    "name": "建德黑洞地下河溶蚀边槽",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_face_03",
+        "author": "Dario Barresi, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/rock_face_03",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0093",
+    "id": "water-v4-hz-monk-tower",
+    "name": "鱼塘卧管排水井",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0094",
+    "id": "water-v4-hz-tide-stilling-well",
+    "name": "潮位井连通静水面",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0095",
+    "id": "water-v4-hz-jiubao-header-stretcher",
+    "name": "九堡鱼鳞石塘迎潮面",
+    "author": "Code Generated World contributors；Dimitrios Savva, Kless Gyzen",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0096",
+    "id": "water-v4-hz-six-wells-four-apertures",
+    "name": "钱塘六井 · 四穿共腔汲水井",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0097",
+    "id": "water-v4-hz-qiandao-planting-float",
+    "name": "千岛湖监测站湖水浮床试验槽",
+    "author": "Code Generated World contributors；Dimitrios Savva",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0098",
+    "id": "water-v4-hz-bianjiashan-landing-piles",
+    "name": "卞家山河埠 · 沿岸与外伸桩基",
+    "author": "Code Generated World contributors；Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0099",
+    "id": "water-v4-hz-westlake-windlet-cove",
+    "name": "西湖湖滨 · 迎风石湾短波",
+    "author": "Code Generated World contributors；Kless Gyzen, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "asset": "brown_mud",
+        "author": "Rob Tuytel",
+        "originalUrl": "https://polyhaven.com/a/brown_mud",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "author": "Kless Gyzen",
+        "originalUrl": "https://polyhaven.com/a/rock_moss_set_01",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0100",
+    "id": "water-v4-hz-fenshui-riffle-pool",
+    "name": "分水江 · 卵石滩脊入潭",
+    "author": "Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/river_small_rocks",
+    "sources": [
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "rock_boulder_cracked",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/rock_boulder_cracked",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0101",
+    "id": "water-v4-hz-canal-bank-passing-wake",
+    "name": "运河二通道 · 船行波抵岸",
+    "author": "Code Generated World contributors；Dimitrios Savva, Rico Cilliers, Rob Tuytel",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/damp_beach_sand_02",
+    "sources": [
+      {
+        "asset": "damp_beach_sand_02",
+        "author": "Dimitrios Savva",
+        "originalUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      },
+      {
+        "asset": "river_small_rocks",
+        "author": "Rob Tuytel, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/river_small_rocks",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "ST0102",
+    "id": "water-v4-hz-qiandao-drawdown-bench",
+    "name": "千岛湖 · 消落岩台漫水",
+    "author": "Code Generated World contributors；Dario Barresi, Rico Cilliers",
+    "license": "MIT（原创构造、程序）；CC0-1.0（扫描输入）",
+    "licenseUrl": "https://polyhaven.com/license",
+    "url": "https://polyhaven.com/a/rock_face_03",
+    "sources": [
+      {
+        "asset": "rock_face_03",
+        "author": "Dario Barresi, Rico Cilliers",
+        "originalUrl": "https://polyhaven.com/a/rock_face_03",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  }
+]
